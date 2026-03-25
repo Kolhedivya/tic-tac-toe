@@ -1,0 +1,140 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #e2e8f0;
+  background: #020617;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light dark;
+  --bg-start: #0f172a;
+  --bg-mid: #1e293b;
+  --bg-end: #020617;
+  --bg-accent: rgba(251, 191, 36, 0.28);
+  --orb-one: radial-gradient(circle, rgba(251, 191, 36, 0.34), rgba(251, 191, 36, 0));
+  --orb-two: radial-gradient(circle, rgba(56, 189, 248, 0.18), rgba(56, 189, 248, 0));
+  --card-bg: rgba(15, 23, 42, 0.82);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --card-shadow: rgba(2, 6, 23, 0.45);
+  --brand-surface: rgba(15, 23, 42, 0.9);
+  --soft-surface: rgba(148, 163, 184, 0.12);
+  --soft-border: rgba(148, 163, 184, 0.2);
+  --menu-bg: rgba(15, 23, 42, 0.94);
+  --overlay-bg: rgba(2, 6, 23, 0.58);
+  --text-main: #f8fafc;
+  --text-soft: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent-text: #fbbf24;
+  --segment-active-bg: rgba(248, 250, 252, 0.12);
+  --segment-active-text: #f8fafc;
+  --input-bg: rgba(15, 23, 42, 0.65);
+  --input-border: rgba(148, 163, 184, 0.25);
+  --square-bg: linear-gradient(180deg, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.96));
+  --square-bg-hover: linear-gradient(180deg, rgba(51, 65, 85, 0.98), rgba(15, 23, 42, 0.98));
+  --square-border: rgba(148, 163, 184, 0.16);
+  --square-highlight: rgba(255, 255, 255, 0.08);
+  --square-highlight-strong: rgba(255, 255, 255, 0.12);
+  --square-shadow: rgba(15, 23, 42, 0.32);
+  --winning-bg: linear-gradient(180deg, #f59e0b, #d97706);
+  --winning-text: #111827;
+  --action-primary-bg: linear-gradient(135deg, #fbbf24, #f59e0b);
+  --action-primary-text: #0f172a;
+  --focus-ring: rgba(59, 130, 246, 0.85);
+  --focus-ring-soft: rgba(59, 130, 246, 0.25);
+  --avatar-surface: rgba(30, 41, 59, 0.7);
+  --avatar-selected-bg: rgba(59, 130, 246, 0.18);
+  --history-item-bg: rgba(15, 23, 42, 0.4);
+  --history-win: #4ade80;
+  --history-loss: #f87171;
+  --history-draw: #fbbf24;
+  --success-bg: rgba(34, 197, 94, 0.14);
+  --success-border: rgba(34, 197, 94, 0.28);
+  --success-text: #bbf7d0;
+  --error-bg: rgba(248, 113, 113, 0.14);
+  --error-border: rgba(248, 113, 113, 0.28);
+  --error-text: #fecaca;
+}
+
+:root[data-theme="light"] {
+  color: #0f172a;
+  background: #f8fafc;
+  color-scheme: light;
+  --bg-start: #fff8ed;
+  --bg-mid: #fde68a;
+  --bg-end: #dbeafe;
+  --bg-accent: rgba(251, 146, 60, 0.26);
+  --orb-one: radial-gradient(circle, rgba(251, 146, 60, 0.32), rgba(251, 146, 60, 0));
+  --orb-two: radial-gradient(circle, rgba(14, 165, 233, 0.24), rgba(14, 165, 233, 0));
+  --card-bg: rgba(255, 252, 245, 0.78);
+  --card-border: rgba(251, 146, 60, 0.2);
+  --card-shadow: rgba(251, 146, 60, 0.18);
+  --brand-surface: rgba(255, 247, 237, 0.86);
+  --soft-surface: rgba(255, 255, 255, 0.64);
+  --soft-border: rgba(148, 163, 184, 0.34);
+  --menu-bg: rgba(255, 250, 240, 0.96);
+  --overlay-bg: rgba(15, 23, 42, 0.22);
+  --text-main: #0f172a;
+  --text-soft: #3f3f46;
+  --text-muted: #64748b;
+  --accent-text: #c2410c;
+  --segment-active-bg: rgba(249, 115, 22, 0.16);
+  --segment-active-text: #9a3412;
+  --input-bg: rgba(255, 255, 255, 0.72);
+  --input-border: rgba(251, 146, 60, 0.22);
+  --square-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(255, 237, 213, 0.92));
+  --square-bg-hover: linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(254, 215, 170, 0.95));
+  --square-border: rgba(251, 146, 60, 0.22);
+  --square-highlight: rgba(255, 255, 255, 0.92);
+  --square-highlight-strong: rgba(255, 255, 255, 0.95);
+  --square-shadow: rgba(251, 146, 60, 0.18);
+  --winning-bg: linear-gradient(180deg, #fb923c, #f97316);
+  --winning-text: #431407;
+  --action-primary-bg: linear-gradient(135deg, #f97316, #fb923c);
+  --action-primary-text: #431407;
+  --focus-ring: rgba(14, 165, 233, 0.7);
+  --focus-ring-soft: rgba(14, 165, 233, 0.18);
+  --avatar-surface: rgba(255, 237, 213, 0.72);
+  --avatar-selected-bg: rgba(249, 115, 22, 0.14);
+  --history-item-bg: rgba(255, 255, 255, 0.58);
+  --history-win: #15803d;
+  --history-loss: #dc2626;
+  --history-draw: #b45309;
+  --success-bg: rgba(34, 197, 94, 0.12);
+  --success-border: rgba(34, 197, 94, 0.24);
+  --success-text: #166534;
+  --error-bg: rgba(239, 68, 68, 0.12);
+  --error-border: rgba(239, 68, 68, 0.24);
+  --error-text: #991b1b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+h1,
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.4rem);
+  line-height: 1;
+  color: var(--text-main);
+}
